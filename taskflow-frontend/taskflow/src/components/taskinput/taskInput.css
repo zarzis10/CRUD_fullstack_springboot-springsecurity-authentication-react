@@ -1,0 +1,77 @@
+/* Container global du composant */
+.element {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #f5f5f5; /* fond clair */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+/* Titre */
+.element h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  color: #333;
+  text-align: center;
+}
+
+/* Formulaire */
+.element form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Chaque champ */
+.element form div {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.element form label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Inputs */
+.element form input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.element form input:focus {
+  border-color: #1f6feb;
+  box-shadow: 0 0 5px rgba(31, 111, 235, 0.3);
+}
+
+/* Bouton */
+.element button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background-color: #1f6feb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.element button:hover {
+  background-color: #155acb;
+  transform: translateY(-2px);
+}
+
+.element button:active {
+  transform: translateY(0);
+}

@@ -1,0 +1,110 @@
+/* Carte de tâche */
+.single-task {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  font-family: 'Arial', sans-serif;
+  width: 80%;
+}
+
+/* Section ID */
+.single-task .task-id {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #333;
+  margin-right: 16px;
+  min-width: 30px;
+  text-align: center;
+}
+
+/* Contenu de la tâche (titre + description) */
+.single-task .task-content {
+  flex: 1;
+}
+
+.single-task .task-content title {
+  display: block;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #1f6feb;
+  margin-bottom: 6px;
+  word-break: break-word;
+}
+
+.single-task .task-content description {
+  display: block;
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+/* Boutons d'action */
+.single-task .task-actions {
+  display: flex;
+  gap: 6px;
+  margin-left: 12px;
+  flex-shrink: 0;
+}
+
+/* Boutons carrés */
+.single-task .btn {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  padding: 0;
+}
+
+/* Status bouton */
+.single-task .status-btn {
+  background-color: #f0ad4e;
+  color: #fff;
+}
+.single-task .status-btn:hover {
+  background-color: #ec971f;
+  transform: translateY(-1px);
+}
+
+/* Edit bouton */
+.single-task .edit-btn {
+  background-color: #5bc0de;
+  color: #fff;
+}
+.single-task .edit-btn:hover {
+  background-color: #31b0d5;
+  transform: translateY(-1px);
+}
+
+/* Delete bouton */
+.single-task .delete-btn {
+  background-color: #d9534f;
+  color: #fff;
+}
+.single-task .delete-btn:hover {
+  background-color: #c9302c;
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media(max-width: 500px) {
+  .single-task {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .single-task .task-actions {
+    margin-top: 8px;
+    justify-content: flex-start;
+  }
+}
